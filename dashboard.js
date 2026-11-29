@@ -305,8 +305,7 @@ function update(){
 
     const cryptoInleg=som(data.filter(cryptoRow),"Inleg");
     const minerInleg=som(data.filter(minerRow),"Inleg");
-    const airnodeInleg=data.filter(airnodeRow)
-    .reduce((s,x)=>s+n(x.Inleg)*n(x.Aantal),0);
+    const airnodeInleg=som(data.filter(airnodeRow),"Inleg");
 
     const inleg=som(selectie,"Inleg");
     const volume=som(selectie,"Tokens");
