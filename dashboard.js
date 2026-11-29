@@ -144,6 +144,7 @@ function cryptoTabel(bron){
 
         return `
         <tr>
+            <td>${x.Datum||""}</td>
             <td>${x.Wie||""}</td>
             <td>${x.Crypto||""}</td>
             <td>${euro(inleg)}</td>
@@ -185,6 +186,7 @@ function simpeleTabel(id,filter,toonType=false){
         .filter(filter)
         .map(x=>`
             <tr>
+                <td>${x.Datum||""}</td>
                 <td>${x.Wie||""}</td>
                 <td>${x.Crypto||""}</td>
                 ${toonType?`<td>${x.Type||""}</td>`:""}
